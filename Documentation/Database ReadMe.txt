@@ -12,6 +12,9 @@ REVISION DETAILS
 NOTES ABOUT THIS DOCUMENT	
 	This document serves as a reference to the database objects utilized by the PHP server.
 	The database is a MySql database and the syntax is constrained by MySql syntax.
+	The tracked schema can be recreated from Database/schema.sql.
+		Example: mysql -u user -p test_database < Database/schema.sql
+	This schema file is for database structure only; do not commit live Raspberry Pi data exports.
 	Decimal valuse in MySql use the following convention "decimal(X,Y)" where X is the total number of digits
 		and Y is the number of digits after the decimal point. Ex. 12.3 is valid, whereas 123.4 is not for decimal(3,1).
 */
@@ -74,7 +77,7 @@ NOTES ABOUT THIS DOCUMENT
 	The Foreign Key (golferID) references [GOLFERS].{golferID}
 	The Foreign Key (teeID) references [TEE_INFORMATION].{uniqueID}
 
-[GOLF_BAG]
+[GOLF_CLUBS]
 +--------------+------------+--------+---+-------+--------------+
 |Field         |Type        |Nullable|Key|Default|Extra         |
 +--------------+------------+--------+---+-------+--------------+
@@ -87,6 +90,19 @@ NOTES ABOUT THIS DOCUMENT
 +--------------+------------+--------+---+-------+--------------+
 	The Foreign Key (golferID) references [GOLFERS].{golferID}
 	The Foreign Key (clubID) references [CLUB_TYPES].{uniqueID}
+
+[HOLE_INFORMATION]
++---------------+-------------------+--------+---+-------+--------------+
+|Field          |Type               |Nullable|Key|Default|Extra         |
++---------------+-------------------+--------+---+-------+--------------+
+|uniqueID       |int                |NO      |PRI|NULL   |auto_increment|
+|teeID          |smallint           |NO      |FK |NULL   |              |
+|holeNumber     |tinyint            |NO      |   |NULL   |              |
+|yardage        |smallint unsigned  |NO      |   |NULL   |              |
+|par            |tinyint            |NO      |   |NULL   |              |
+|handicapRating |tinyint            |NO      |   |NULL   |              |
++---------------+-------------------+--------+---+-------+--------------+
+	The Foreign Key (teeID) references [TEE_INFORMATION].{uniqueID}
 
 
 	MySQL >> C# Type mapping
