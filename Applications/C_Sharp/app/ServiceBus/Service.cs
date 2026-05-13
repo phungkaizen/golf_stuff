@@ -1,4 +1,7 @@
-﻿using DataModels;
+﻿// FILE: Service.cs
+// DESCRIPTION: Service helpers for coordinating repository calls.
+
+using DataModels;
 using Repositories;
 using System;
 using System.Collections.Generic;

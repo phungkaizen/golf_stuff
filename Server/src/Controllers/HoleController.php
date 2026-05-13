@@ -1,4 +1,8 @@
 <?php
+/*
+FILE: HoleController.php
+DESCRIPTION: Hole API controller endpoints.
+*/
 	namespace App\Controller;
 
 	use PDO;

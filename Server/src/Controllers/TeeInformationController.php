@@ -1,4 +1,8 @@
 <?php
+/*
+FILE: TeeInformationController.php
+DESCRIPTION: Tee information API controller endpoints.
+*/
 	namespace App\Controller;
 
 	use PDO;

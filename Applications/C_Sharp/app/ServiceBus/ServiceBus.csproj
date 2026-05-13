@@ -1,3 +1,7 @@
+<!--
+FILE: ServiceBus.csproj
+DESCRIPTION: Project file for service coordination helpers.
+-->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

@@ -1,4 +1,7 @@
-﻿namespace DataModels
+﻿// FILE: Models.cs
+// DESCRIPTION: Shared data model classes for golfers, courses, tees, clubs, and holes.
+
+namespace DataModels
 {
     public class Golfer
     {

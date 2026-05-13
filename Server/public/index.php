@@ -1,4 +1,8 @@
 <?php
+/*
+FILE: index.php
+DESCRIPTION: HTTP front controller and route registration for the golf_stuff API.
+*/
 
 	require_once '../src/Router.php';
 	require_once '../src/Controllers/ApiController.php';

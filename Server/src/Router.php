@@ -1,4 +1,8 @@
 <?php
+/*
+FILE: Router.php
+DESCRIPTION: Minimal request router for method/path controller dispatch.
+*/
 
 	class Router
 	{

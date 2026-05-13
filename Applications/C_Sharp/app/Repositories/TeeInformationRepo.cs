@@ -1,4 +1,7 @@
-﻿using System;
+﻿// FILE: TeeInformationRepo.cs
+// DESCRIPTION: Repository methods for tee information API access.
+
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;

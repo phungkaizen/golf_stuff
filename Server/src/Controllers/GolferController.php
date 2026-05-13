@@ -1,4 +1,8 @@
 <?php
+/*
+FILE: GolferController.php
+DESCRIPTION: Golfer API controller endpoints.
+*/
 
 	namespace App\Controller;
 

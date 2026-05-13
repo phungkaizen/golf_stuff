@@ -1,4 +1,7 @@
-﻿using DataModels;
+﻿// FILE: ClubTypeRepo.cs
+// DESCRIPTION: Repository methods for club type API access.
+
+using DataModels;
 using System;
 using System.Collections.Generic;
 using System.IO;

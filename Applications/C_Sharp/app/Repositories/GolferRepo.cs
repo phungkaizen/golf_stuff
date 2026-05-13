@@ -1,4 +1,7 @@
-﻿using DataModels;
+﻿// FILE: GolferRepo.cs
+// DESCRIPTION: Repository methods for golfer API access.
+
+using DataModels;
 using System;
 using System.Collections.Generic;
 using System.IO;

@@ -1,3 +1,6 @@
+// FILE: Program.cs
+// DESCRIPTION: WinForms application entry point.
+
 using System;
 using System.Collections.Generic;
 using System.Linq;

@@ -1,4 +1,7 @@
-﻿using Newtonsoft.Json;
+﻿// FILE: RepositoryPrototype.cs
+// DESCRIPTION: Generic repository contract for CRUD-style API access.
+
+using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
 using System.IO;

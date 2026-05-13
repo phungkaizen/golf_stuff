@@ -1,4 +1,9 @@
 /*
+FILE: Database ReadMe.txt
+DESCRIPTION: Database setup and reference notes for the golf_stuff data model.
+*/
+
+/*
 FILE  				: Database ReadMe.txt
 AUTHOR				: Cody J. McBride
 AUTHOR CONTACT			: cody.j.mcbride@gmail.com

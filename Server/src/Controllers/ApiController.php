@@ -1,4 +1,8 @@
 <?php
+/*
+FILE: ApiController.php
+DESCRIPTION: Base informational API endpoints.
+*/
 
 	namespace App\Controller;
 

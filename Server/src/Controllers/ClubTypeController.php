@@ -1,4 +1,8 @@
 <?php
+/*
+FILE: ClubTypeController.php
+DESCRIPTION: Club type API controller endpoints.
+*/
 	namespace App\Controller;
 
 	use PDO;

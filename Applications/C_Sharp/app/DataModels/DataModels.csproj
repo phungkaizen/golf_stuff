@@ -1,3 +1,7 @@
+<!--
+FILE: DataModels.csproj
+DESCRIPTION: Project file for shared golf_stuff data models.
+-->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

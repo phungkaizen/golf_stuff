@@ -1,4 +1,8 @@
 <?php
+/*
+FILE: SimpleControllerPrototype.php
+DESCRIPTION: Prototype controller structure for CRUD endpoints.
+*/
 	namespace App\Controller;
 
 	use PDO;

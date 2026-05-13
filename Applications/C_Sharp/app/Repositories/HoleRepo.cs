@@ -1,4 +1,7 @@
-﻿using DataModels;
+﻿// FILE: HoleRepo.cs
+// DESCRIPTION: Repository methods for hole API access.
+
+using DataModels;
 using System;
 using System.Collections.Generic;
 using System.IO;

@@ -1,4 +1,7 @@
-﻿using DataModels;
+﻿// FILE: frmGolfer.cs
+// DESCRIPTION: Golfer form event handling and UI logic.
+
+using DataModels;
 using Repositories;
 using ServiceBus;
 using System;

@@ -1,3 +1,6 @@
+# FILE: .htaccess
+# DESCRIPTION: Apache rewrite rules for routing golf_stuff API requests.
+
 DirectoryIndex index.php
 
 RewriteEngine On

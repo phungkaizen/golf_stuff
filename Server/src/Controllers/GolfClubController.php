@@ -1,4 +1,8 @@
 <?php
+/*
+FILE: GolfClubController.php
+DESCRIPTION: Golf club API controller endpoints.
+*/
 	namespace App\Controller;
 
 	use PDO;

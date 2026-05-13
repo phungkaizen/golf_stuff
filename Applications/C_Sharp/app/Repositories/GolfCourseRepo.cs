@@ -1,4 +1,7 @@
-﻿using System;
+﻿// FILE: GolfCourseRepo.cs
+// DESCRIPTION: Repository methods for golf course API access.
+
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;

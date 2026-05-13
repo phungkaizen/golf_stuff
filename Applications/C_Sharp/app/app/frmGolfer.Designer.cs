@@ -1,4 +1,7 @@
-﻿
+﻿// FILE: frmGolfer.Designer.cs
+// DESCRIPTION: Designer-generated layout for the golfer form.
+
+
 namespace app
 {
     partial class frmGolfer
