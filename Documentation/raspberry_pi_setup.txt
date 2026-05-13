@@ -48,6 +48,31 @@ Steps:
 	sudo ufw allow 'Apache'
 	Navigate to the ip address of the pi
 		should get Apache2 default page
+
+//Automated Server Setup
+	Clone or copy this repository onto the Raspberry Pi
+		Example: git clone https://github.com/codyjmcb/golf_stuff.git
+	Open a terminal at the repository root
+	Run the setup script:
+		sudo bash Server/setup_raspberry_pi.sh
+	The script will:
+		Install Apache, PHP, MariaDB, and the PHP MySQL extension
+		Enable Apache rewrite support for Server/public/.htaccess
+		Copy the repository into /var/www/golf_stuff
+		Point Apache at /var/www/golf_stuff/Server/public
+		Create the default database/user expected by the PHP controllers
+	Test the server from the Raspberry Pi:
+		curl http://localhost/test
+	Test the server from another computer on the network:
+		http://<ip address>/test
+
+//Optional Setup Script Overrides
+	The script uses the current hard-coded PHP controller database defaults:
+		DB_NAME=test_database
+		DB_USER=user
+		DB_PASSWORD=password
+	To use different values, pass environment variables before the script:
+		sudo DB_NAME=golf_database DB_USER=golfapp DB_PASSWORD="<password>" bash Server/setup_raspberry_pi.sh
 	
 	
 	
